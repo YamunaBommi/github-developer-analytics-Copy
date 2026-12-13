@@ -1,0 +1,16 @@
+# Java / Maven
+*.class
+target/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE files
+.project
+.classpath
+.settings/
